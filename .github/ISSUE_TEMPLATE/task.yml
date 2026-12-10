@@ -1,0 +1,62 @@
+name: Development Task
+description: A single unit of work with a defined deliverable
+title: "[TASK] "
+labels: ["type: task"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What this task achieves, in one sentence.
+      placeholder: "Example: Expose a /health endpoint that reports the active LLM provider."
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      description: What will exist when this is done — a file, an endpoint, a script, a document.
+      placeholder: "Example: src/api/health.py with a GET /health route returning {status, provider}."
+    validations:
+      required: true
+
+  - type: input
+    id: estimate
+    attributes:
+      label: Time Estimate
+      placeholder: "e.g. 1 day"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Area of Ownership
+      options:
+        - Python / Application
+        - DevOps / Infra
+        - Shared
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Which tasks must be completed first? Reference issue numbers.
+      placeholder: "Blocked by #12"
+    validations:
+      required: false
+
+  - type: textarea
+    id: done
+    attributes:
+      label: Definition of Done
+      description: Measurable criteria that mark this task as complete.
+      placeholder: |
+        - [ ] Code merged to main
+        - [ ] Unit tests cover the happy path and one failure case
+        - [ ] Documented in docs/
+    validations:
+      required: true
