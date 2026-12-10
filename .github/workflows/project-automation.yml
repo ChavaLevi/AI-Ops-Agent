@@ -1,0 +1,17 @@
+name: Project Automation
+
+on:
+  issues:
+    types: [opened, labeled]
+  pull_request:
+    types: [opened, closed]
+
+jobs:
+  sync-project:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Note on Project automation
+        run: |
+          echo "Project column automation is configured natively in the"
+          echo "GitHub Project settings (Settings -> Workflows), not in Actions."
+          echo "See docs/PROJECT-SETUP.md for the built-in workflow list."
