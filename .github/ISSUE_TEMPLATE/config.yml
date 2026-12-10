@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Project Overview
+    url: https://github.com/ORG/REPO#readme
+    about: Read the project overview and architecture before opening an issue.
