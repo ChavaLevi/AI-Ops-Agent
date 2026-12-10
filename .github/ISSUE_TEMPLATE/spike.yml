@@ -1,0 +1,50 @@
+name: Research Spike
+description: Time-boxed research with a defined written deliverable
+title: "[SPIKE] "
+labels: ["type: spike"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research Question
+      description: The specific question this spike answers. Be narrow.
+      placeholder: "Example: Which LLM returns schema-valid JSON most reliably for root-cause analysis?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: approach
+    attributes:
+      label: Approach
+      description: How the question will be answered — dataset, tools, method.
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: Deliverable
+      description: The written artifact that closes this spike.
+      placeholder: "Example: docs/model-comparison.md with a scored table across 12 incidents."
+    validations:
+      required: true
+
+  - type: input
+    id: timebox
+    attributes:
+      label: Timebox
+      description: Hard limit. A spike that exceeds it is closed and re-scoped.
+      placeholder: "e.g. 2 days"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Area of Ownership
+      options:
+        - Python / Application
+        - DevOps / Infra
+        - Shared
+    validations:
+      required: true
