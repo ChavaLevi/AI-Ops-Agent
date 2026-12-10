@@ -1,0 +1,15 @@
+# Default owner for everything not matched below
+*                       @python-dev-username
+
+# Infrastructure and deployment
+/infra/                 @devops-username
+/deploy/                @devops-username
+/.github/workflows/     @devops-username
+
+# Application layer
+/src/                   @python-dev-username
+/tests/                 @python-dev-username
+
+# Documentation — both review
+/docs/                  @devops-username @python-dev-username
+/README.md              @devops-username @python-dev-username
