@@ -1,0 +1,47 @@
+name: Bug Report
+description: Something is not behaving as specified
+title: "[BUG] "
+labels: ["type: bug"]
+body:
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Run `incident-agent ...`
+        2. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs or Error Output
+      render: shell
+    validations:
+      required: false
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical - blocks the demo path
+        - Major - blocks a phase deliverable
+        - Minor - cosmetic or non-blocking
+    validations:
+      required: true
